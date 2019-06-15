@@ -1,10 +1,10 @@
 Welcome to the jenkinsAPIExample wiki!
 * get queue id  after build the job 
 
-http://bkci.qa.web.com/jenkins/queue/item/16675/
+http://ci.qa.web.com/jenkins/queue/item/16675/
 
 * query job status 
-http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
+http://ci.qa.web1.com/jenkins/queue/item/16675/api/json?pretty=true
 ``` json 
 {
   "_class" : "hudson.model.Queue$BuildableItem",
@@ -15,7 +15,7 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
         {
           "_class" : "hudson.model.StringParameterValue",
           "name" : "JavaParams",
-          "value" : "3.6.0 0000 tsq4givr givr"
+          "value" : "3.6.0 0000 tsq4g1ivrii g1ivrii"
         }
       ]
     },
@@ -44,16 +44,16 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
   "buildable" : true,
   "id" : 16675,
   "inQueueSince" : 1560567921503,
-  "params" : "\nJavaParams=3.6.0 0000 tsq4givr givr",
+  "params" : "\nJavaParams=3.6.0 0000 tsq4g1ivrii g1ivrii",
   "stuck" : true,
   "task" : {
     "_class" : "hudson.model.FreeStyleProject",
-    "name" : "Deploy_Package_DMZ",
-    "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/",
+    "name" : "Deploy_Package_MB",
+    "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/",
     "color" : "blue"
   },
   "url" : "queue/item/16675/",
-  "why" : "没有带有标签 ‘DMZ_TA_1_173.36.202.711’ 的节点",
+  "why" : "没有带有标签 ‘MB_TA_1_173.36.202.711’ 的节点",
   "buildableStartMilliseconds" : 1560567928259,
   "pending" : false
 }
@@ -74,7 +74,7 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
         {
           "_class" : "hudson.model.StringParameterValue",
           "name" : "JavaParams",
-          "value" : "3.6.0 0000 tsq4givr givr"
+          "value" : "3.6.0 0000 tsq4g1ivrii g1ivrii"
         }
       ]
     },
@@ -103,12 +103,12 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
   "buildable" : false,
   "id" : 16675,
   "inQueueSince" : 1560567921503,
-  "params" : "\nJavaParams=3.6.0 0000 tsq4givr givr",
+  "params" : "\nJavaParams=3.6.0 0000 tsq4g1ivrii g1ivrii",
   "stuck" : false,
   "task" : {
     "_class" : "hudson.model.FreeStyleProject",
-    "name" : "Deploy_Package_DMZ",
-    "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/",
+    "name" : "Deploy_Package_MB",
+    "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/",
     "color" : "blue_anime"
   },
   "url" : "queue/item/16675/",
@@ -117,7 +117,7 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
   "executable" : {
     "_class" : "hudson.model.FreeStyleBuild",
     "number" : 15,
-    "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/"
+    "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/15/"
   }
 }
 ``` 
@@ -126,11 +126,11 @@ http://bkci.qa.webex.com/jenkins/queue/item/16675/api/json?pretty=true
   "executable" : {
     "_class" : "hudson.model.FreeStyleBuild",
     "number" : 15,
-    "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/"
+    "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/15/"
   }
 ```  
 query job status 
-http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/api/json?pretty=true
+http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/15/api/json?pretty=true
 
 ```  json
 {
@@ -142,7 +142,7 @@ http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/api/json?pretty=true
         {
           "_class" : "hudson.model.StringParameterValue",
           "name" : "JavaParams",
-          "value" : "3.6.0 0000 tsq4givr givr"
+          "value" : "3.6.0 0000 tsq4g1ivrii g1ivrii"
         }
       ]
     },
@@ -210,15 +210,15 @@ http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/api/json?pretty=true
   "duration" : 148436,
   "estimatedDuration" : 200284,
   "executor" : null,
-  "fullDisplayName" : "Deploy_Package_DMZ #15",
+  "fullDisplayName" : "Deploy_Package_MB #15",
   "id" : "15",
   "keepLog" : false,
   "number" : 15,
   "queueId" : 16675,
   "result" : "SUCCESS",
   "timestamp" : 1560568388822,
-  "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/",
-  "builtOn" : "DMZ_TA_1_173.36.202.71",
+  "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/15/",
+  "builtOn" : "MB_TA_1_173.36.202.71",
   "changeSet" : {
     "_class" : "hudson.scm.EmptyChangeLogSet",
     "items" : [
@@ -235,15 +235,15 @@ http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/15/api/json?pretty=true
 
 result or 
 ```   json
-  "fullDisplayName" : "Deploy_Package_DMZ #16",
+  "fullDisplayName" : "Deploy_Package_MB #16",
   "id" : "16",
   "keepLog" : false,
   "number" : 16,
   "queueId" : 16677,
   "result" : null,
   "timestamp" : 1560568702439,
-  "url" : "http://bkci.qa.webex.com/jenkins/job/Deploy_Package_DMZ/16/",
-  "builtOn" : "DMZ_TA_1_173.36.202.71",
+  "url" : "http://ci.qa.web1.com/jenkins/job/Deploy_Package_MB/16/",
+  "builtOn" : "MB_TA_1_173.36.202.71",
   "changeSet" : {
     "_class" : "hudson.scm.EmptyChangeLogSet",
     "items" : [
